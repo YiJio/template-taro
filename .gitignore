@@ -1,0 +1,19 @@
+node_modules/
+dist/
+deploy_versions/
+.temp/
+.rn_temp/
+.swc/
+
+# WeChat DevTools personal settings
+project.private.config.json
+
+# upload keys: NEVER commit these
+private.*.key
+
+# env files (can opt-in for committing if needed)
+#.env*
+
+*.log
+.DS_Store
+#notes.txt

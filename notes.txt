@@ -1,0 +1,9 @@
+NOTES TO MYSELF FOR PROJECTS
+
+- EDIT package.json AND project.config.json BEFORE RUNNING `npm i`.
+
+- DELETE the mock services before releasing.
+
+- Delete what you don't need (see "Trimming Checklist" in README.md).
+
+- Uncomment from .gitignore.

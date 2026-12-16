@@ -1,0 +1,17 @@
+/* global styles and design tokens. `page` is WeChat, `html` is the browser build */
+page,
+html {
+	--color-brand: #07c160;
+	--color-danger: #fa5151;
+	--color-text: #111111;
+	--color-text-secondary: #666666;
+	--color-border: #e5e5e5;
+	--color-background: #f7f7f7;
+	background: var(--color-background);
+	color: var(--color-text);
+	font-size: 28px;
+}
+
+.h-muted { color: var(--color-text-secondary); }
+.h-title { font-size: 40px; font-weight: 700; }
+.h-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
